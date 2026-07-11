@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.pth
+*.ckpt
+data/paderborn/raw/
+data/raw/
+results/**/checkpoints/
+wandb/
+runs/
+*.log
+.env
+.DS_Store
+Thumbs.db

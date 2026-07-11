@@ -1,0 +1,7 @@
+thresholds:
+  threshold1: 0.35
+  threshold2: 0.70
+models:
+  low: cnn
+  medium: resnet1d
+  high: transformer1d

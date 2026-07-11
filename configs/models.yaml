@@ -1,0 +1,13 @@
+num_classes: 10
+input_channels: 1
+models:
+  cnn:
+    hidden_channels: 32
+  resnet1d:
+    channels: 64
+    blocks: 3
+  transformer1d:
+    d_model: 64
+    nhead: 4
+    num_layers: 2
+    dim_feedforward: 128
